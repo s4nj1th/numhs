@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="assets/logo.png" alt="NumHs Logo" width="150"/>
+    <img src="assets/logo.png" alt="NumHs Logo" width="300"/>
 </div>
 
 A small, NumPy-inspired array library implemented in Haskell. `NumHs` provides a lightweight `Array` type and a collection of common numerical and array-manipulation utilities so you can work with vectors and matrices in a familiar, functional style.
